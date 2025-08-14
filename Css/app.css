@@ -43,6 +43,7 @@ a {
   flex-direction: column;
 }
 .headerinfo {
+  width: 47%;
   display: flex;
   gap: 1rem;
   flex-direction: column;
@@ -321,6 +322,7 @@ svg.icon-left {
   display: flex;
   flex-direction: column;
   margin-bottom: 4rem;
+  gap: 2rem;
 }
 .big-chef {
   margin: 0 auto;
@@ -330,7 +332,7 @@ svg.icon-left {
 .big-chef img {
   border-radius: 200px;
   opacity: 0.9;
-  width: 320px;
+  max-height: auto;
   max-width: 100%;
 }
 .lillogos {
@@ -541,4 +543,42 @@ footer {
   font-size: 16px;
   line-height: 100%;
   letter-spacing: 0%;
+}
+.card-box {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+.appinfo img{
+  cursor: pointer;
+}
+@media only screen and (min-width: 650px) {
+  .headerinfo{
+    width: 35%;
+  }
+  .realheader {
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  }
+  .card-box {
+    flex-direction: row;
+  }
+  .section2 {
+    flex-direction: row;
+  }
+  .lastsection {
+    flex-direction: row-reverse;
+  }
+  .footercontainer {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .lillogos {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 3rem;
+    
+  }
 }
