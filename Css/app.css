@@ -120,7 +120,7 @@ svg.icon-left {
 }
 .realheader input[type="search"]::placeholder {
   padding-left: 24px;
-  font-family: Sofia Pro;
+  font-family: Sofia sans;
   font-weight: 400;
   font-style: Regular;
   font-size: 18px;
@@ -139,7 +139,7 @@ svg.icon-left {
   max-width: 100%;
   height: 45px;
   border: none;
-  font-family: Sofia Pro;
+  font-family: Sofia sans;
   font-weight: 400;
   font-style: Regular;
   font-size: 18px;
@@ -168,7 +168,7 @@ svg.icon-left {
   max-width: 100%;
   color: #000;
   border-radius: 100px;
-  font-family: Sofia Pro;
+  font-family: Sofia sans;
   font-weight: 400;
   font-style: Regular;
   font-size: 18px;
@@ -181,7 +181,7 @@ svg.icon-left {
   margin-bottom: 8rem;
 }
 .today-special h1 {
-  font-family: Sofia sofa;
+  font-family: Sofia sans;
   font-weight: 700;
   font-style: Bold;
   font-size: 48px;
@@ -191,7 +191,7 @@ svg.icon-left {
 }
 .today-special p {
   padding-top: 1.5rem;
-  font-family: Sofia Pro;
+  font-family: Sofia sans;
   font-weight: 400;
   font-style: Regular;
   font-size: 18px;
@@ -213,6 +213,7 @@ svg.icon-left {
   width: 310px;
   max-width: 100%;
   height: 368px;
+  margin: 0 auto;
   max-height: 100%;
   border-radius: 20px;
   background: linear-gradient(
@@ -224,9 +225,10 @@ svg.icon-left {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  /* gap: 3rem; */
+  gap: 3rem;
   align-items: center;
   position: relative;
+  margin-top: 10rem;
 }
 .card img {
   width: 198px;
@@ -237,14 +239,41 @@ svg.icon-left {
   top: -100px;
 }
 .mini-imgs {
-  
-  width: 38px;
-  height: 38px;
-  max-height: 100%;
-  max-width: 100%;
+  padding-top: 5rem;
+  display: flex;
+  position: relative;
+  align-items: center;
+  gap: 7rem;
+  flex-direction: row;
+}
+.mini-imgs span {
   display: flex;
   align-items: center;
+  gap: 0.4rem;
+  font-family: Sofia sans;
+  font-weight: 400;
+  font-style: Medium;
+  font-size: 18px;
 }
+.mini-imgs svg {
+  color: #ffbe1a;
+}
+.card p {
+  font-family: Sofia sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: center;
+  text-transform: capitalize;
+}
+.img-box {
+  display: flex;
+  width: 40px;
+  max-width: 100%;
+}
+
 .card button {
   background-color: #f65f5f;
   border: none;
@@ -261,7 +290,7 @@ svg.icon-left {
   text-transform: capitalize;
   padding: 0.6rem;
   position: absolute;
-  bottom: -20px;
+  bottom: -16px;
 }
 .food-info {
   margin-top: 1rem;
@@ -275,10 +304,116 @@ svg.icon-left {
   font-weight: 600;
   font-style: Semi Bold;
   font-size: 24px;
-  leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0px;
   text-align: center;
   text-transform: capitalize;
   color: #f54748;
+}
+.section2 {
+  margin-top: 10rem;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4rem;
+}
+.big-chef {
+  position: relative;
+  padding-bottom: 5rem;
+}
+.big-chef img {
+  border: 8px solid;
+  border-image: linear-gradient(360deg, #f5474800, #fdc55e) 1;
+  border-radius: 400px;
+
+  width: 320px;
+  max-width: 100%;
+}
+.lillogos{
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.icon-img{
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.lillogos img{
+  width: 26px;
+  max-width: 100%;
+}
+.chef-info{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 1.6rem;
+}
+.chef-info h1 {
+  font-family: Sofia sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+.chef-info p {
+  font-family: Sofia sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.red {
+  color: #f54748;
+}
+.yellow {
+  color: #fdce77;
+}
+.chef-info button{
+  padding: .8rem 1.6rem;
+}
+.themenu{
+  max-height: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.themenu h1{
+  font-family: Sofia sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 100%;
+text-align: center;
+text-transform: capitalize;
+
+}
+.menu ul{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+}
+.menu ul li{
+  list-style-type: none;
+  padding: 0.7rem 1.6rem ;
+  border: 2px solid #ffffff8e;
+  border-radius: 100px;
+}
+.menu ul li:hover{
+  background-color: #f54748;
+}
+.menu ul li a{
+  text-decoration: none;
+  color: #ffffff8a;
+
+}
+.menu ul li a:hover{
+  color: #000;
+}
+.btngooglepaly img{
+  width: 135px;
+  max-width: 100%;
 }
